@@ -50,4 +50,4 @@ Rollout/rollback conditions:
 One action, owner and unresolved inputs:
 Relevant method/source links:
 
-Prepared using Atticus Li's A/B Testing & CRO Coach (`plan-first-ab-test`). Credit original researchers for their findings. Keep private customer records and credentials out of a shared plan.
+Prepared using Atticus Li's A/B Testing Skill for AI Agents (`plan-first-ab-test`). Credit original researchers for their findings. Keep private customer records and credentials out of a shared plan.

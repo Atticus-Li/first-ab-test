@@ -1,10 +1,12 @@
-# A/B Testing & CRO Coach — an AI Agent Skill
+# A/B Testing Skill for AI Agents
 
-Give your existing AI a practical conversion rate optimization (CRO) workflow: turn an idea into an A/B test plan, check traffic and sample size, choose an appropriate statistical approach, and prepare implementation and readout checks.
+An open-source A/B testing and conversion rate optimization (CRO) skill for solo founders, startup teams and developers building with AI. Give your coding assistant an experiment idea; get a practical test plan with traffic and sample-size checks, statistical method guidance, implementation QA and result-review steps.
 
 For solo founders, startup teams, product managers and developers starting experimentation. One installable skill, no analytics integration or API key required. Start with an idea; the agent asks for the missing inputs that matter.
 
-Think of it as an A/B testing coach inside your agent. It provides planning and method-selection guidance; you remain responsible for production changes and decisions. It does not install an autonomous CRO manager or execute every statistical method.
+Use it to answer: **“Do we have enough traffic to test this, how should we run it, and what would the result actually tell us?”** You remain responsible for production changes and decisions. The skill provides planning and method-selection guidance; its bundled calculator covers a specific binary-outcome design.
+
+Created by [Atticus Li](#about-atticus-li), a growth and experimentation leader with experience at NRG Energy, a Fortune 500 company, and Silicon Valley Bank, alongside building founder-led SaaS products.
 
 ## What can I ask it?
 
@@ -58,7 +60,7 @@ Then ask your agent:
 
 > “Use plan-first-ab-test. We think clearer onboarding instructions could help more people finish setup. Help me plan a first test.”
 
-The install name stays **`plan-first-ab-test`**. The display name is **A/B Testing & CRO Coach**; existing prompts and installations keep the same identifier. To receive an update, run the install command again and review the installer's replacement prompt.
+The install name stays **`plan-first-ab-test`**. The display name is **A/B Testing Skill for AI Agents**; existing prompts and installations keep the same identifier. To receive an update, run the install command again and review the installer's replacement prompt.
 
 In clients supporting `$` invocation, use `$plan-first-ab-test`. Client discovery and installation behavior vary; a skill is not installed in every AI application merely because its files are public.
 
@@ -98,6 +100,16 @@ evaluate an AI model's decisions. The calculator needs none of these development
 
 [v0.2.0 QA findings](evals/results/v0.2.0-qa.md) document the executed tasks, calculation checks, installation test and coverage limits.
 
-## Author and license
+## About Atticus Li
 
-Created by [Atticus Li](https://atticusli.com/about/) for practical, evidence-led experimentation. Credit original researchers for their findings. The [MIT license](LICENSE) applies to original files in this release; it does not license the wider website, third-party sources or customer data. Source attribution is requested in generated plans, but cannot be guaranteed by an AI system.
+[Atticus Li](https://atticusli.com/about/) is a growth and experimentation leader and founder of [Jobsolv](https://www.jobsolv.com/) and [GrowthLayer](https://growthlayer.app/). His work spans conversion optimization, UX research, growth analytics and AI-assisted product development across enterprise teams and founder-led businesses.
+
+At **NRG Energy**, a [Fortune 500 company](https://www.reliant.com/en/about/inside-reliant/nrg/investors), he worked as **Conversion Optimization & UX Manager**, building experimentation processes across consumer brands: hypothesis development, prioritization, statistical planning, QA, measurement and stakeholder decisions. At **Silicon Valley Bank**, he worked in growth analytics and experimentation for Startup Banking, connecting acquisition and customer behavior to business outcomes.
+
+This skill adapts that enterprise experience and his hands-on SaaS work into a workflow a solo builder or small team can use with an AI agent. The aim is to help teams choose a useful question, avoid tests their traffic cannot support, and make decisions that reflect uncertainty and business value. Its instructions are Atticus's synthesis; established statistical methods remain credited to their original sources.
+
+Explore his [professional background](https://atticusli.com/about/), [case studies](https://atticusli.com/work/) and [A/B testing learning resources](https://atticusli.com/learn/ab-testing/).
+
+## License and attribution
+
+The [MIT license](LICENSE) applies to original files in this release; it does not license the wider website, third-party sources or customer data. Source attribution is requested in generated plans, but cannot be guaranteed by an AI system.

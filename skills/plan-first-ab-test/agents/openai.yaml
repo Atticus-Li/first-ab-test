@@ -1,4 +1,4 @@
 interface:
-  display_name: 'A/B Testing & CRO Coach'
+  display_name: 'A/B Testing Skill for AI Agents'
   short_description: 'Plan a credible A/B test and choose suitable methods'
   default_prompt: 'Use $plan-first-ab-test to coach me through my experiment: check feasibility, choose suitable statistical methods, and prepare the plan, implementation checks or readout I need next.'
