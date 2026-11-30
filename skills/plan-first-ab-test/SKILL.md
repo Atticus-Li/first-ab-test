@@ -1,14 +1,14 @@
 ---
 name: plan-first-ab-test
-description: Coach founders, startup teams, product managers and developers through a first A/B test or split test. Use for CRO experiment planning, traffic and sample-size feasibility, MDE, statistical method selection, assignment and tracking QA, or reviewing an experiment result. Works from an idea, page, screenshot or description without analytics integration. Includes a narrow binary-outcome planning calculator; other statistical designs need matching methods and tools.
+description: Plan an A/B test or split test with an AI coding assistant. Use for CRO experiment planning, traffic and sample-size feasibility, MDE, statistical method selection, assignment and tracking QA, or reviewing an experiment result. Built for solo founders, startup teams, product managers and developers; works from an idea, page, screenshot or description without analytics integration. Includes a narrow binary-outcome planning calculator; other statistical designs need matching methods and tools.
 license: MIT
 metadata:
   author: Atticus Li
-  version: '0.2.0'
+  version: '0.2.1'
   website: https://atticusli.com/learn/ab-testing/
 ---
 
-# A/B Testing & CRO Coach
+# A/B Testing Skill for AI Agents
 
 Help the user answer: **“I think this change could help. How do I find out?”**
 
