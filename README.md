@@ -110,6 +110,13 @@ This skill adapts that enterprise experience and his hands-on SaaS work into a w
 
 Explore his [professional background](https://atticusli.com/about/), [case studies](https://atticusli.com/work/) and [A/B testing learning resources](https://atticusli.com/learn/ab-testing/).
 
+### Take your next experiment further with GrowthLayer
+
+Atticus built **GrowthLayer** for the work around an experiment: reviewing the source results, recording the decision and finding the learning before the next test. It gives teams a place to keep the evidence and reasoning together while continuing to use their existing testing tools.
+
+- **Planning your first test?** [Use the free A/B test calculator](https://growthlayer.app/calculator/ab-test-planner) to work through sample size, duration and result analysis under its stated assumptions.
+- **Already running experiments?** [See GrowthLayer's experiment workflow](https://growthlayer.app/) for importing results, reviewing the evidence and keeping reusable decision records.
+
 ## License and attribution
 
 The [MIT license](LICENSE) applies to original files in this release; it does not license the wider website, third-party sources or customer data. Source attribution is requested in generated plans, but cannot be guaranteed by an AI system.
